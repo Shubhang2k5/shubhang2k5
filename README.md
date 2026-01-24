@@ -1,5 +1,7 @@
 <h1 align="center">Hi 👋, I'm Shubhang Jha</h1>
-<h3 align="center">A passionate frontend developer from India</h3>
+<h3 align="center">Computer Science student with a strong focus on DSA and core programming fundamentals.
+Currently learning Web Development and working on improving problem-solving skills through consistent practice.
+Open to learning, collaboration, and growth.</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=shubhang2k5&label=Profile%20views&color=0e75b6&style=flat" alt="shubhang2k5" /> </p>
 
