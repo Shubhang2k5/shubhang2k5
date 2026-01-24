@@ -1,7 +1,10 @@
 <h1 align="center">Hi 👋, I'm Shubhang Jha</h1>
-<h3 align="center">Computer Science student with a strong focus on DSA and core programming fundamentals.
-Currently learning Web Development and working on improving problem-solving skills through consistent practice.
-Open to learning, collaboration, and growth.</h3>
+<p align="center">
+  Computer Science student with a strong focus on <b>DSA</b> and core programming fundamentals.<br>
+  Currently learning <b>Web Development</b> and improving problem-solving skills through consistent practice.<br>
+  Open to learning, collaboration, and growth.
+</p>
+
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=shubhang2k5&label=Profile%20views&color=0e75b6&style=flat" alt="shubhang2k5" /> </p>
 
