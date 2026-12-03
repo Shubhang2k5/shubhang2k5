@@ -74,22 +74,6 @@ Interested in software development, problem solving, and continuous learning.
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=shubhang2k5&show_icons=true&theme=tokyonight" alt="github stats" />
-</p>
-
-<p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=shubhang2k5&theme=tokyonight" alt="streak stats" />
-</p>
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs?username=shubhang2k5&show_icons=true&locale=en&layout=compact&theme=tokyonight" alt="top languages" />
-</p>
-
----
-
 ## 🚀 Current Focus
 
 - Solving DSA problems consistently
